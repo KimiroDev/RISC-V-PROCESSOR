@@ -1,0 +1,2 @@
+simulation_sources/top.sv
+design_sources/*.v

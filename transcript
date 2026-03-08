@@ -1,0 +1,53 @@
+# do run_waveform.do
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work work 
+# Modifying modelsim.ini
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 23:14:06 on Mar 08,2026
+# vlog -reportprogress 300 -sv simulation_sources/top.sv design_sources/PC.v design_sources/alu.v design_sources/alu_control.v design_sources/control.v design_sources/data_memory.v design_sources/dut.v design_sources/forwarding_unit.v design_sources/hazard_detection.v design_sources/imm_gen.v design_sources/instruction_memory.v design_sources/pc_mux.v design_sources/register_bank.v 
+# -- Compiling module top
+# -- Compiling module PC
+# -- Compiling module alu
+# -- Compiling module alu_control
+# -- Compiling module control
+# -- Compiling module data_memory
+# -- Compiling module dut
+# -- Compiling module forwarding_unit
+# -- Compiling module hazard_detection
+# -- Compiling module imm_gen
+# -- Compiling module memory
+# -- Compiling module register_bank
+# 
+# Top level modules:
+# 	top
+# End time: 23:14:07 on Mar 08,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim top "+MEMFILE=scripts/p1.mem" 
+# Start time: 23:14:07 on Mar 08,2026
+# Loading sv_std.std
+# Loading work.top
+# Loading work.dut
+# Loading work.PC
+# Loading work.memory
+# Loading work.control
+# Loading work.register_bank
+# Loading work.imm_gen
+# Loading work.hazard_detection
+# Loading work.forwarding_unit
+# Loading work.alu_control
+# Loading work.alu
+# Loading work.data_memory
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: matei  Hostname: DEVICE  ProcessID: 18508
+#           Attempting to use alternate WLF file "./wlftaakg72".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlftaakg72
+# Loading memory file: scripts/p1.mem
+# ** Note: $finish    : simulation_sources/top.sv(14)
+#    Time: 1310 ns  Iteration: 0  Instance: /top
+# 1
+# Break in Module top at simulation_sources/top.sv line 14
+# 0 ps
+# 1375500 ps
+# End time: 23:14:26 on Mar 08,2026, Elapsed time: 0:00:19
+# Errors: 0, Warnings: 2
